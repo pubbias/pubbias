@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="257" height="22" viewBox="0 0 257 22" role="img" aria-label="Completed Cohort: 586,662 Participants">
+  <title>Completed Cohort: 586,662 Participants</title>
+  <clipPath id="c">
+    <rect width="257" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#c)">
+    <rect width="119" height="22" fill="#0f172a"/>
+    <rect x="119" width="138" height="22" fill="#059669"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">
+    <text x="59" y="15" fill="#cbd5e1">Completed Cohort</text>
+    <text x="188" y="15" fill="#ffffff">586,662 Participants</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="22" viewBox="0 0 286 22" role="img" aria-label="Streamable HTTP /mcp: Keyless | &lt;120 Tokens">
+  <title>Streamable HTTP /mcp: Keyless | &lt;120 Tokens</title>
+  <clipPath id="c">
+    <rect width="286" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#c)">
+    <rect width="147" height="22" fill="#0f172a"/>
+    <rect x="147" width="139" height="22" fill="#0284c7"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">
+    <text x="73" y="15" fill="#cbd5e1">Streamable HTTP /mcp</text>
+    <text x="216" y="15" fill="#ffffff">Keyless | &lt;120 Tokens</text>
+  </g>
+</svg>
