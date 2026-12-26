@@ -49,7 +49,9 @@
 
 ## 30-Second Multi-Host AI &amp; CLI Quickstart (100% Free · Zero API Key)
 
-> **Open-Source 8-Host Starter Kit (MIT)**: [**`pubbias/pubbias-agent-starter`**](https://github.com/pubbias/pubbias-agent-starter) — includes `server.json`, zero-dependency `bin/pubbias-mcp.mjs` stdio bridge, `skills/pubbias/SKILL.md`, Claude Code `.claude-plugin/`, Gemini CLI `gemini-extension.json`, Cursor, Cline, Glama, non-root `Dockerfile`, and zero-dependency Python / TypeScript systematic-review DOI mirage screeners.
+> **Open-Source 8-Host Starter Kit (MIT)**: [**`pubbias/pubbias-agent-starter`**](https://github.com/pubbias/pubbias-agent-starter) — includes `server.json`, zero-dependency `bin/pubbias-mcp.mjs` stdio bridge, `skills/pubbias/SKILL.md` ([**`skills.sh/pubbias/pubbias-agent-starter`**](https://www.skills.sh/pubbias/pubbias-agent-starter)), Claude Code `.claude-plugin/`, Gemini CLI `gemini-extension.json`, Cursor, Cline, Glama, non-root `Dockerfile`, and zero-dependency Python / TypeScript systematic-review DOI mirage screeners.
+>
+> **DeepSeek Harness (`dsh`) Native Plugin (MIT)**: [**`pubbias/dsh-pubbias`**](https://github.com/pubbias/dsh-pubbias) — zero-dependency `dsh.bundle` plugin registering all 6 tools natively on `ctx.tools` (`dsh plugin --profile web add https://github.com/pubbias/dsh-pubbias/releases/download/v1.2.0/dsh-pubbias-1.2.0.tgz`).
 
 ### 1. Claude Code / Agent Skills (`skills.sh`) / Gemini CLI
 
