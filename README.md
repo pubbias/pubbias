@@ -16,6 +16,7 @@
     <a href="https://pubbias.com/trial/NCT04664361"><img src="./assets/stat-gate.svg" alt="5-Tier Primary Gate: 732 Mirages Filtered" /></a>
     <a href="https://pubbias.com/.well-known/mcp.json"><img src="./assets/stat-mcp.svg" alt="Streamable HTTP /mcp: Keyless & <120 Tokens" /></a>
     <a href="https://doi.org/10.5281/zenodo.25664438"><img src="./assets/stat-doi.svg" alt="CERN Zenodo DOI: 10.5281/zenodo.25664438" /></a>
+    <a href="https://colab.research.google.com/github/pubbias/pubbias-agent-starter/blob/main/notebooks/pubbias_doi_audit_and_dehype_demo.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Google Colab" /></a>
     <a href="https://x.com/pubbias_com"><img src="./assets/stat-x.svg" alt="X: @pubbias_com" /></a>
   </p>
 
@@ -42,7 +43,7 @@
 | Audit Surface | Live Canonical Endpoint | Statutory &amp; Algorithmic Capability |
 | :--- | :--- | :--- |
 | **1. Global Denominator Matrix** | [**`pubbias.com`**](https://pubbias.com) | Audits **36 benchmark supplements, peptides, longevity molecules &amp; devices** across **5,355 NIH `ClinicalTrials.gov` interventional studies** (**586,662** deduplicated completed participants; **2,042/3,989** completed trials disclosed), plus **8** outcome-domain leaderboards and **150** trial sponsors. |
-| **2. 5-Tier Primary Result Gate** | [**`pubbias.com/methodology`**](https://pubbias.com/methodology)<br />[**`doi:10.5281/zenodo.25664438`**](https://zenodo.org/records/25664438) | Filters review-table mirages (`CITED_IN_REVIEWS_ONLY`) and recruitment protocols (`PROTOCOL_ONLY_MIRAGE`), weights peer-review lag `w(Δt)` (`<24m` window exempt), and runs **L5 Orphan Rescue** (`PROBABLE_UNLINKED_PUBLICATION`) for unlinked PI papers. |
+| **2. 5-Tier Primary Result Gate** | [**`pubbias.com/methodology`**](https://pubbias.com/methodology)<br />[**`doi:10.5281/zenodo.25664438`**](https://zenodo.org/records/25664438)<br />[**`Kaggle Dataset (CC BY 4.0)`**](https://www.kaggle.com/datasets/pubbiasresearch/nih-clinical-trial-publication-bias-benchmark) | Filters review-table mirages (`CITED_IN_REVIEWS_ONLY`) and recruitment protocols (`PROTOCOL_ONLY_MIRAGE`), weights peer-review lag `w(Δt)` (`<24m` window exempt), and runs **L5 Orphan Rescue** (`PROBABLE_UNLINKED_PUBLICATION`) for unlinked PI papers. |
 | **3. `#stack=` Hype Tax Sandbox** | [**`pubbias.com/#stack=...`**](https://pubbias.com/#stack=urolithin-a:115,nmn:68,resveratrol:45,creatine:18) | **100% browser-local** RFC 3986 URL-hash calculator (zero cookies, zero PII), interactive 60fps Bayesian selection-pressure (`ρ_sel ∈ [0, 1]`) stress slider, and `1600×900` clinical audit report PNG export. |
 | **4. Machine-First AI Protocol** | [**`pubbias.com/mcp`**](https://pubbias.com/.well-known/mcp.json) · [**`/llms-full.txt`**](https://pubbias.com/llms-full.txt) · [**`/openapi.json`**](https://pubbias.com/openapi.json) | Keyless Streamable HTTP MCP (**6 read-only tools**, `<120 tokens` compact responses, reverse DOI/PMID audit across **6,594+** indexed papers), A2A `0.3.0`, Agent Skills RFC `0.2.0`, `/*.md` mirrors, and RSS [**`/feed.xml`**](https://pubbias.com/feed.xml). |
 
