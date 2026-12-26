@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="265" height="22" viewBox="0 0 265 22" role="img" aria-label="OSF Registry DOI: 10.17605/OSF.IO/E3WCB">
+  <title>OSF Registry DOI: 10.17605/OSF.IO/E3WCB</title>
+  <clipPath id="c">
+    <rect width="265" height="22" rx="4" fill="#fff"/>
+  </clipPath>
+  <g clip-path="url(#c)">
+    <rect width="115" height="22" fill="#0f172a"/>
+    <rect x="115" width="150" height="22" fill="#0284c7"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">
+    <text x="57" y="15" fill="#cbd5e1">OSF Registry DOI</text>
+    <text x="190" y="15" fill="#ffffff">10.17605/OSF.IO/E3WCB</text>
+  </g>
+</svg>
