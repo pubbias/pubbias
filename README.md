@@ -49,13 +49,18 @@
 
 ## 30-Second Multi-Host AI &amp; CLI Quickstart (100% Free · Zero API Key)
 
-> **Open-Source 8-Host Starter Kit (MIT)**: [**`pubbias/pubbias-agent-starter`**](https://github.com/pubbias/pubbias-agent-starter) — includes `server.json`, zero-dependency `bin/pubbias-mcp.mjs` stdio bridge, `skills/pubbias/SKILL.md` ([**`skills.sh/pubbias/pubbias-agent-starter`**](https://www.skills.sh/pubbias/pubbias-agent-starter)), Claude Code `.claude-plugin/`, Gemini CLI `gemini-extension.json`, Cursor, Cline, Glama, non-root `Dockerfile`, and zero-dependency Python / TypeScript systematic-review DOI mirage screeners.
+> **Open-Source Python SDK &amp; 8-Host Starter Kit (MIT)**: [**`pubbias/pubbias-agent-starter`**](https://github.com/pubbias/pubbias-agent-starter) — includes zero-dependency Python SDK &amp; CLI (`pip install pubbias` · `uvx pubbias`), `server.json`, `bin/pubbias-mcp.mjs` stdio bridge, `skills/pubbias/SKILL.md` ([**`skills.sh/pubbias/pubbias-agent-starter`**](https://www.skills.sh/pubbias/pubbias-agent-starter)), Claude Code `.claude-plugin/`, Gemini CLI `gemini-extension.json`, Cursor, Cline, Glama, non-root `Dockerfile`, and systematic-review DOI mirage screeners.
 >
 > **DeepSeek Harness (`dsh`) Native Plugin (MIT)**: [**`pubbias/dsh-pubbias`**](https://github.com/pubbias/dsh-pubbias) — zero-dependency `dsh.bundle` plugin registering all 6 tools natively on `ctx.tools` (`dsh plugin --profile web add https://github.com/pubbias/dsh-pubbias/releases/download/v1.2.0/dsh-pubbias-1.2.0.tgz`).
 
-### 1. Claude Code / Agent Skills (`skills.sh`) / Gemini CLI
+### 1. Python SDK &amp; CLI (`pip install pubbias` · `uvx pubbias`), Claude Code, Agent Skills &amp; Gemini CLI
 
 ```bash
+# Official Zero-Dependency Python SDK, CLI & MCP Stdio Server (PyPI)
+pip install pubbias
+pubbias doi 10.1007/s11357-022-00705-1 10.3390/ijms25105503
+# (or zero-install MCP stdio bridge via uv: uvx pubbias)
+
 # Claude Code Plugin Marketplace (1-step MCP + Agent Skill install on Claude Code 2.1.275+)
 /plugin install pubbias --marketplace pubbias/pubbias-agent-starter
 # (or direct Streamable HTTP MCP: claude mcp add --transport http pubbias https://pubbias.com/mcp)
